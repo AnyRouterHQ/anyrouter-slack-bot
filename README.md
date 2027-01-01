@@ -53,6 +53,7 @@ back, and that a look-alike base URL is refused.
 ## Notes
 
 - The default model is `anyrouter/free`, which picks the best free model
-  available. Free models are `$0` per token on Go and up, with no daily cap.
+  available. Free models cost no credits and have request limits;
+  see the [current free limits](https://anyrouter.dev/docs/features/free-tier).
 - To pin a model, change the `model` argument in `src/app.mjs`.
 - Bring-your-own-key routes through your own provider keys at `$0` markup.
