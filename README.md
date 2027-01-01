@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A small Slack bot that answers a slash command through
-[AnyRouter](https://anyrouter.dev). It shows the shortest useful path from a
+[AnyRouter](https://anyrouter.dev/?utm_source=github&utm_medium=readme&utm_campaign=anyrouter-slack-bot). It shows the shortest useful path from a
 Slack message to a routed model call: one `sk-ar-v1-` key, one base URL, and
 AnyRouter handles routing and failover.
 
@@ -54,6 +54,6 @@ back, and that a look-alike base URL is refused.
 
 - The default model is `anyrouter/free`, which picks the best free model
   available. Free models cost no credits and have request limits;
-  see the [current free limits](https://anyrouter.dev/docs/features/free-tier).
+  see the [current free limits](https://anyrouter.dev/docs/features/free-tier?utm_source=github&utm_medium=readme&utm_campaign=anyrouter-slack-bot).
 - To pin a model, change the `model` argument in `src/app.mjs`.
 - Bring-your-own-key routes through your own provider keys at `$0` markup.
